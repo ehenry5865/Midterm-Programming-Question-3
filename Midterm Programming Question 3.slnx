@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Midterm Programming Question 3/Midterm Programming Question 3.vcxproj" />
+</Solution>
